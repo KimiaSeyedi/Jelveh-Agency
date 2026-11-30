@@ -1,0 +1,20 @@
+
+::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+
+  ::-webkit-scrollbar-track {
+    border-radius: 5px;
+  }
+  
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: #7fa8ff;
+    border-radius: 5px;
+
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #447fff;
+  }

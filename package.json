@@ -1,0 +1,25 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tailwind":"npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "animate.css": "^4.1.1",
+    "flowbite": "^2.0.0",
+    "jquery": "^3.7.1",
+    "live-server": "^1.2.2",
+    "lottie": "^0.0.1",
+    "lottie-web": "^5.12.2",
+    "swiper": "^11.0.4"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.5"
+  }
+}

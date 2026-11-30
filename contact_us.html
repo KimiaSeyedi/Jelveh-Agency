@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./static/Fonts/fontawesome/css/all.css" />
+    <link rel="stylesheet" href="./libs/animate.css/animate.min.css" />
+    <link rel="stylesheet" href="./libs/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./dist/output.css" />
+    <link rel="stylesheet" href="./partials/css/main.css" />
+  </head>
+  <body class="body">
+    <nav class="nav-bg-color">
+      <div
+        class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-2"
+      >
+        <div class="flex gap-5">
+          <div class="flex items-center md:order-2">
+            <button
+              type="button"
+              class="flex mr-3 text-sm bg-gray-800 rounded-full md:mr-0 focus:ring-4 focus:ring-gray-300 dark:focus:ring-gray-600"
+              id="user-menu-button"
+              aria-expanded="false"
+              data-dropdown-toggle="user-dropdown"
+              data-dropdown-placement="bottom"
+            >
+              <span class="sr-only">بازکردن منو کاربر</span>
+              <img
+                class="w-12 h-12 rounded-full"
+                src="./static/images/Profile/Pedram.jpg"
+                alt="user photo"
+              />
+            </button>
+            <!-- Dropdown menu -->
+            <div
+              class="z-50 hidden my-4 text-base list-none bg-nav_background_light divide-y divide-nav_inside_background_light rounded-lg shadow dark:bg-nav_background_dark dark:divide-nav_inside_background_dark"
+              id="user-dropdown"
+            >
+              <div class="px-4 py-3" dir="rtl">
+                <span class="block text-sm text-gray-900 dark:text-white"
+                  >پدرام آذینی</span
+                >
+                <span
+                  class="block text-sm text-gray-500 truncate dark:text-gray-400"
+                  >Pedram.Azini@gmail.com</span
+                >
+              </div>
+              <ul class="py-2" aria-labelledby="user-menu-button" dir="rtl">
+                <li>
+                  <a
+                    href="#"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-nav_inside_background_light dark:hover:bg-nav_inside_background_dark dark:text-gray-200 dark:hover:text-white"
+                    >داشبورد</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-nav_inside_background_light dark:hover:bg-nav_inside_background_dark dark:text-gray-200 dark:hover:text-white"
+                    >تنظیمات</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-nav_inside_background_light dark:hover:bg-nav_inside_background_dark dark:text-gray-200 dark:hover:text-white"
+                    >ورود / ثبت‌نام</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-nav_inside_background_light dark:hover:bg-nav_inside_background_dark dark:text-gray-200 dark:hover:text-white"
+                    >خروج</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="flex items-center md:order-2 max-md:hidden mr-1">
+            <button
+              type="button"
+              data-dropdown-toggle="language-dropdown-menu"
+              class="flex text-sm bg-gray-800 rounded-full md:mr-0 focus:ring-4 focus:ring-gray-300 dark:focus:ring-gray-600"
+            >
+              <img
+                src="./static/images/flags/iran_flag.svg"
+                alt=""
+                class="w-8 h-8 rounded-full"
+              />
+            </button>
+            <!-- Dropdown -->
+            <div
+              class="z-50 hidden my-4 text-base list-none bg-white divide-y divide-gray-100 rounded-lg shadow dark:bg-gray-700"
+              id="language-dropdown-menu"
+            >
+              <ul class="py-2 font-medium" role="none">
+                <li>
+                  <a
+                    href="#"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white"
+                    role="menuitem"
+                  >
+                    <div class="inline-flex items-center">
+                      <img
+                        src="./static/images/flags/us_flag.svg"
+                        alt=""
+                        class="w-3.5 h-3.5 rounded-full mr-2"
+                      />
+                      English (US)
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white"
+                    role="menuitem"
+                  >
+                    <div class="inline-flex items-center">
+                      <img
+                        src="./static/images/flags/iran_flag.svg"
+                        alt=""
+                        class="w-3.5 h-3.5 rounded-full mr-2"
+                      />
+                      فارسی (ایران)
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="flex items-center md:order-2 md:hidden">
+            <button
+              type="button"
+              class="flex mr-3 text-sm rounded-full md:mr-0"
+              id="dropdownDefaultButton"
+              aria-expanded="false"
+              data-dropdown-toggle="tell-dropdown"
+              data-dropdown-placement="bottom"
+            >
+              <i
+                class="phone-btn fa-duotone fa-phone-rotary text-[2rem] dark:text-white"
+              ></i>
+            </button>
+            <div
+              class="z-50 hidden my-4 text-base list-none bg-nav_background_light divide-y divide-nav_inside_background_light rounded-lg shadow dark:bg-nav_background_dark dark:divide-nav_inside_background_dark"
+              id="tell-dropdown"
+            >
+              <div class="px-4 py-3" dir="rtl">
+                <div class="flex gap-3 items-center text-color-light">
+                  <i
+                    class="fa-duotone fa-envelopes text-4xl phone-btn max-md:text-3xl"
+                  ></i>
+                  <div class="flex flex-col text-lg gap-1 max-md:text-base">
+                    <div>
+                      <a
+                        href="mailto:pedram.azini@gmail.com"
+                        class="duration-150 hover:text-color-light-green"
+                        >ایمیل میخوای؟</a
+                      >
+                    </div>
+                    <span>pedram.azini@gmail.com</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-4 py-3" dir="rtl">
+                <div class="flex gap-3 items-center text-color-light">
+                  <i class="fa-duotone fa-phone-volume text-4xl phone-btn"></i>
+                  <div class="flex flex-col text-lg gap-1">
+                    <a
+                      href="tel:+989120309428"
+                      class="duration-150 hover:text-color-light-green"
+                      >یه زنگ بزن بهمون</a
+                    >
+                    <span dir="ltr">+98 912 030 9428</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div dir="rtl" class="max-md:flex md:hidden items-center">
+          <button
+            data-collapse-toggle="navbar-dropdown"
+            type="button"
+            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+            aria-controls="navbar-dropdown"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Open main menu</span>
+            <svg
+              class="w-5 h-5"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 17 14"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M1 1h15M1 7h15M1 13h15"
+              />
+            </svg>
+          </button>
+          <a href="#" class="flex items-center">
+            <img
+              src="./static/images/LOGOPACK/Artboard 1NNN.png"
+              class="h-[60px] mr-3 dark:block hidden"
+              alt="Jelveh Agency Logo"
+            />
+            <img
+              src="./static/images/LOGOPACK/Artboard 1NN.png"
+              class="h-[60px] mr-3 dark:hidden"
+              alt="Jelveh Agency Logo"
+            />
+          </a>
+        </div>
+
+        <div class="hidden w-full md:block md:w-auto grow" id="navbar-dropdown">
+          <ul
+            class="flex flex-col font-medium items-center p-4 md:p-0 mt-4 border rounded-lg md:flex-row md:space-x-8 md:mt-0 md:border-0 justify-center gap-2 nav-ul-bg-color"
+          >
+            <li>
+              <a
+                href="#"
+                class="block py-2 pl-3 pr-4 rounded md:p-0 nav-text-color"
+                aria-current="page"
+                >در تماس باشید</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="block py-2 pl-3 pr-4 rounded md:p-0 nav-text-color"
+                aria-current="page"
+                >خدمات سئو</a
+              >
+            </li>
+            <li class="max-md:hidden relative">
+              <div
+                id="logo_anim"
+                class="hidden top-[-20%] left-1/2 transform -translate-x-1/2 w-[140px] z-10"
+              ></div>
+              <div class="h-[60px] w-[60px] relative">
+                <a href="index.html" class="flex items-center w-full h-full">
+                  <img
+                    src="./static/images/LOGOPACK/Artboard 1NNN.png"
+                    class="logo h-[60px] absolute z-20 animate__animated dark:block hidden"
+                    alt="Jelveh Agency Logo"
+                  />
+                  <img
+                    src="./static/images/LOGOPACK/Artboard 1NN.png"
+                    class="logo h-[60px] absolute z-20 animate__animated dark:hidden"
+                    alt="Jelveh Agency Logo"
+                  />
+                </a>
+              </div>
+            </li>
+            <li>
+              <a
+                href="./ui_ux.html"
+                class="block py-2 pl-3 pr-4 rounded md:p-0 nav-text-color"
+                >UI/UX طراحی</a
+              >
+            </li>
+            <li>
+              <a
+                class="block py-2 pl-3 pr-4 rounded md:p-0 nav-text-color cursor-not-allowed"
+                >طراحی وب‌سایت</a
+              >
+            </li>
+            <li class="md:hidden flex mt-3 justify-between w-full">
+              <div class="flex items-center md:order-2">
+                <button
+                  type="button"
+                  class="flex mr-3 text-sm rounded-full md:mr-0"
+                  id="user-menu-button"
+                  aria-expanded="false"
+                >
+                  <span class="sr-only">Open user menu</span>
+                  <i
+                    class="dark-btn fa-duotone fa-moon-stars text-[2rem] dark:text-white"
+                  ></i>
+                </button>
+              </div>
+              <div class="flex items-center md:order-2 mr-1">
+                <button
+                  type="button"
+                  data-dropdown-toggle="language-dropdown-menu"
+                  class="flex text-sm bg-gray-800 rounded-full md:mr-0 focus:ring-4 focus:ring-gray-300 dark:focus:ring-gray-600"
+                >
+                  <img
+                    src="./static/images/flags/iran_flag.svg"
+                    alt=""
+                    class="w-8 h-8 rounded-full"
+                  />
+                </button>
+                <!-- Dropdown -->
+                <div
+                  class="z-50 hidden my-4 text-base list-none bg-white divide-y divide-gray-100 rounded-lg shadow dark:bg-gray-700"
+                  id="language-dropdown-menu"
+                >
+                  <ul class="py-2 font-medium" role="none">
+                    <li>
+                      <a
+                        href="#"
+                        class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white"
+                        role="menuitem"
+                      >
+                        <div class="inline-flex items-center">
+                          <img
+                            src="./static/images/flags/us_flag.svg"
+                            alt=""
+                            class="w-3.5 h-3.5 rounded-full mr-2"
+                          />
+                          English (US)
+                        </div>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white"
+                        role="menuitem"
+                      >
+                        <div class="inline-flex items-center">
+                          <img
+                            src="./static/images/flags/iran_flag.svg"
+                            alt=""
+                            class="w-3.5 h-3.5 rounded-full mr-2"
+                          />
+                          فارسی (ایران)
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="max-md:hidden flex gap-5 ml-1">
+          <div class="flex items-center md:order-2">
+            <button
+              type="button"
+              class="flex mr-3 text-sm rounded-full md:mr-0"
+              id="dropdownDefaultButton"
+              aria-expanded="false"
+              data-dropdown-toggle="tel-dropdown"
+              data-dropdown-placement="bottom"
+            >
+              <i
+                class="phone-btn fa-duotone fa-phone-rotary text-[2rem] dark:text-white"
+              ></i>
+            </button>
+            <div
+              class="z-50 hidden my-4 text-base list-none bg-nav_background_light divide-y divide-nav_inside_background_light rounded-lg shadow dark:bg-nav_background_dark dark:divide-nav_inside_background_dark"
+              id="tel-dropdown"
+            >
+              <div class="px-4 py-3" dir="rtl">
+                <div class="flex gap-3 items-center text-color-light">
+                  <i
+                    class="fa-duotone fa-envelopes text-4xl phone-btn max-md:text-3xl"
+                  ></i>
+                  <div class="flex flex-col text-lg gap-1 max-md:text-base">
+                    <div>
+                      <a
+                        href="mailto:pedram.azini@gmail.com"
+                        class="duration-150 hover:text-color-light-green"
+                        >ایمیل میخوای؟</a
+                      >
+                    </div>
+                    <span>pedram.azini@gmail.com</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-4 py-3" dir="rtl">
+                <div class="flex gap-3 items-center text-color-light">
+                  <i class="fa-duotone fa-phone-volume text-4xl phone-btn"></i>
+                  <div class="flex flex-col text-lg gap-1">
+                    <a
+                      href="tel:+989120309428"
+                      class="duration-150 hover:text-color-light-green"
+                      >یه زنگ بزن بهمون</a
+                    >
+                    <span dir="ltr">+98 912 030 9428</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center md:order-2">
+            <button
+              type="button"
+              class="flex mr-3 text-sm rounded-full md:mr-0"
+              id="user-menu-button"
+              aria-expanded="false"
+            >
+              <span class="sr-only">Open user menu</span>
+              <i
+                class="dark-btn fa-duotone fa-moon-stars text-[2rem] dark:text-white"
+              ></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div>
+      <div class="max-w-screen-xl mx-auto relative my-10" dir="rtl">
+        <div class="w-full h-[600px]">
+          <div class="h-full w-full rounded-md flex max-md:flex-col" dir="rtl">
+            <div class="h-full w-[30%]  py-5 px-1 max-md:w-full max-md:h-1/2">
+              <div class="w-full">
+                <h2 class="header-text text-color-main-blue">
+                  یه سر بزن بهمون !!
+                </h2>
+              </div>
+              <div
+                class="w-full flex justify-center py-6 rounded-md overflow-hidden h-full max-md:px-5"
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3239.405017938335!2d51.42449439235841!3d35.71625648393462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzXCsDQyJzU3LjgiTiA1McKwMjUnMjAuNSJF!5e0!3m2!1sfa!2s!4v1706387294465!5m2!1sfa!2s"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  class="rounded-md h-3/4 w-full"
+                ></iframe>
+              </div>
+            </div>
+            <div class="h-full w-[70%] py-5 px-3 max-md:w-full max-md:h-1/2">
+              <div class="w-full flex py-6 flex-col h-full gap-8 px-3 justify-center">
+                <div class="w-full">
+                  <div>
+                    <p
+                      class="text-[16px] font-light text-color-light p-2 text-justify max-sm:text-[14px] max-md:text-[15px]"
+                    >
+                      اگر می خواهید خیال کارفرما را پس از انجام خدمات آسوده
+                      کنید، فقط کافی است بستر مناسبی برای پشتیبانی در اختیار آن
+                      ها قرار دهید. به همین دلیل آژانس نوآوری جلوه به‌صورت منظم
+                      و حرفه‌ای از طریق راه‌های ارتباطی زیر خدمات پس از طراحی
+                      خود را ارائه می‌دهد.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex justify-around p-3 text-color-light max-sm:flex-col gap-y-5"
+                >
+                  <div class="flex gap-3 items-center">
+                    <i
+                      class="fa-duotone fa-envelopes text-4xl phone-btn max-md:text-3xl"
+                    ></i>
+                    <div class="flex flex-col text-lg gap-1 max-md:text-base">
+                      <div>
+                        <a
+                          href="mailto:pedram.azini@gmail.com"
+                          class="duration-150 hover:text-color-light-green"
+                          >ایمیل میخوای؟</a
+                        >
+                      </div>
+                      <span>pedram.azini@gmail.com</span>
+                    </div>
+                  </div>
+                  <div class="flex gap-3 items-center">
+                    <i
+                      class="fa-duotone fa-phone-volume text-4xl phone-btn"
+                    ></i>
+                    <div class="flex flex-col text-lg gap-1">
+                      <a
+                        href="tel:+989120309428"
+                        class="duration-150 hover:text-color-light-green"
+                        >یه زنگ بزن بهمون</a
+                      >
+                      <span dir="ltr">+989120309428</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-full relative">
+        <!-- <div class="wave-light dark:hidden"></div>
+        <div class="wave-dark hidden dark:block"></div> -->
+        <div id="wavee-dark" class="absolute w-full hidden dark:block"></div>
+        <div id="wavee-light" class="absolute w-full dark:hidden"></div>
+      </div>
+      <div class="w-full bg-color-dark-purple">
+        <div class="max-w-screen-xl mx-auto relative pt-32 max-md:pt-9">
+          <div
+            class="w-full h-80 rounded-md flex p-4 text-color-light max-md:flex-col max-md:h-auto max-md:gap-3"
+            dir="rtl"
+          >
+            <div
+              class="w-1/4 h-full flex flex-col items-center bg-color-light-purple absolute top-0 rounded-md p-2 lg:gap-5 max-lg:gap-2 shadow-xl shadow-Paragraph_bg_dark max-md:static max-md:w-full max-md:h-1/4 max-md:shadow-none max-md:gap-3"
+            >
+              <div class="flex items-center gap-2 justify-center">
+                <i class="fa-duotone fa-building"></i>
+                <h4>درباره جلوه</h4>
+              </div>
+              <div
+                class="w-full justify-center items-center relative hidden dark:flex"
+              >
+                <div
+                  class="xl:h-[100px] lg:h-[80px] md:h-[55px] max-md:h-[100px] overflow-hidden bg-color-dark-purple rounded-lg box-content p-[3px]"
+                  id="footer-logo-dark"
+                >
+                  <img
+                    src="./static/images/LOGOPACK/Artboard 1NNN.png"
+                    alt="Your Image"
+                    class="object-cover object-left w-full h-full"
+                  />
+                </div>
+              </div>
+              <div
+                class="w-full flex justify-center items-center relative dark:hidden"
+              >
+                <div
+                  class="xl:h-[100px] lg:h-[80px] md:h-[55px] max-md:h-[100px] overflow-hidden bg-color-dark-purple rounded-lg box-content p-[3px]"
+                  id="footer-logo-light"
+                >
+                  <img
+                    src="./static/images/LOGOPACK/Artboard 1NN.png"
+                    alt="Your Image"
+                    class="object-cover object-left w-full h-full"
+                  />
+                </div>
+              </div>
+              <div class="lg:pb-5 text-justify">
+                <p class="lg:p-2 lg:pt-0 max-lg:px-2">
+                  لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+                  استفاده از طراحان گرافیک است. لورم ایپسوم متن ساختگی با تولید
+                  سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+                  لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+                  استفاده از طراحان گرافیک است.
+                </p>
+              </div>
+            </div>
+            <div class="w-1/4 h-full max-md:hidden"></div>
+            <div
+              class="w-1/4 h-full flex flex-col items-center max-md:w-full max-md:h-1/4"
+            >
+              <div
+                class="flex justify-center items-center gap-2 bg-color-light-purple p-1 rounded-md"
+              >
+                <i class="fa-duotone fa-bridge-suspension"></i>
+                <h4>دسترسی سریع</h4>
+              </div>
+              <div class="flex flex-col mt-10 items-center gap-2 max-md:mt-5">
+                <div>
+                  <a href="">
+                    <i class="fa-duotone fa-house-chimney"></i>
+                    <span>خانه</span>
+                  </a>
+                </div>
+                <div>
+                  <a href="">
+                    <i class="fa-duotone fa-address-card"></i>
+                    <span>درباره ما</span>
+                  </a>
+                </div>
+                <div>
+                  <a href="">
+                    <i class="fa-duotone fa-messages"></i>
+                    <span>تماس با ما</span>
+                  </a>
+                </div>
+                <div>
+                  <a href="">
+                    <i class="fa-duotone fa-scale-balanced"></i>
+                    <span>قوانین</span>
+                  </a>
+                </div>
+                <div>
+                  <a href="">
+                    <i class="fa-duotone fa-briefcase"></i>
+                    <span>فرصت های شغلی</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="w-1/4 h-full flex flex-col items-center max-md:w-full max-md:h-1/4"
+            >
+              <div
+                class="flex justify-center items-center gap-2 bg-color-light-purple p-1 rounded-md max-md:mt-5"
+              >
+                <i class="fa-duotone fa-bullseye-pointer"></i>
+                <h4>نماد ها</h4>
+              </div>
+              <div class="swiper footer-swiper max-md:w-[270px]">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide footer-slide">
+                    <img
+                      src="./static/images/namad/ezgif.com-gif-maker-removebg.png"
+                      alt=""
+                      class="h-2/3"
+                    />
+                  </div>
+                  <div class="swiper-slide footer-slide">
+                    <img
+                      src="./static/images/namad/samandehi.png"
+                      alt=""
+                      class="h-2/3"
+                    />
+                  </div>
+                  <div class="swiper-slide footer-slide">
+                    <img
+                      src="./static/images/namad/kasbokar.webp"
+                      alt=""
+                      class="h-1/2"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="w-1/4 h-full flex flex-col items-center pb-10 max-md:w-full max-md:h-1/4 max-md:mt-5"
+            >
+              <div
+                class="flex justify-center items-center gap-2 bg-color-light-purple p-1 rounded-md"
+              >
+                <i class="fa-duotone fa-hashtag"></i>
+                <h4>شبکه های اجتماعی</h4>
+              </div>
+              <div class="text-3xl mt-10 flex justify-center gap-2 flex-wrap">
+                <a href="">
+                  <i
+                    class="bg-color-light-purple p-1 rounded-md fa-brands fa-linkedin"
+                  ></i>
+                </a>
+                <a href="">
+                  <i
+                    class="bg-color-light-purple p-1 rounded-md fa-brands fa-square-youtube"
+                  ></i>
+                </a>
+                <a href="">
+                  <i
+                    class="bg-color-light-purple p-1 rounded-md fa-brands fa-github"
+                  ></i>
+                </a>
+                <a href="">
+                  <i
+                    class="bg-color-light-purple p-1 rounded-md fa-brands fa-facebook"
+                  ></i>
+                </a>
+                <a href="">
+                  <i
+                    class="bg-color-light-purple p-1 rounded-md fa-brands fa-instagram"
+                  ></i>
+                </a>
+              </div>
+              <div class="mt-10">
+                <a href="">
+                  <p class="text-center">
+                    تهران، تهران، میدان هفتم تیر، خیابان کریمخان‌زند، خردمند
+                    شمالی، کوچه دی، پلاک 5
+                  </p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./libs/jquery/dist/jquery.min.js"></script>
+    <script src="./libs/lottie-web/build/player/lottie.min.js"></script>
+    <script src="./libs/flowbite/dist/flowbite.min.js"></script>
+    <script src="./libs/swiper/swiper-bundle.min.js"></script>
+    <script src="./partials/js/darkmode.js"></script>
+    <script src="./partials/js/phone_btn.js"></script>
+    <script src="./partials/js/menu_items.js"></script>
+    <!-- <script src="./partials/js/page_load.js"></script> -->
+    <script src="./partials/js/footer_logo.js"></script>
+    <script src="./partials/js/footer_swiper.js"></script>
+    <script src="./partials/js/contact_us.js"></script>
+    <script src="./partials/js/footer_wave.js"></script>
+  </body>
+</html>

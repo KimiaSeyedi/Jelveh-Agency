@@ -1,0 +1,10 @@
+/node_modules/*
+!/node_modules/animate.css
+!/node_modules/swiper
+!/node_modules/jquery
+!/node_modules/lottie-web
+!/node_modules/flowbite
+/tailwind.config.js
+/src
+/.vscode
+/static/Fonts/fontawesome/svgs
